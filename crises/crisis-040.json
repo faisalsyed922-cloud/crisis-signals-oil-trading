@@ -1,0 +1,11 @@
+{
+  "crisis": 40,
+  "development": false,
+  "status": "failed",
+  "failure": {
+    "turn": 2,
+    "state": 1,
+    "kind": "parse_failure",
+    "reason": "refusal"
+  }
+}

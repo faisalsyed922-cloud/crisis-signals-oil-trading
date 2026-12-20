@@ -1,0 +1,4 @@
+condition,n,estimate,ci_low,ci_high
+baseline,20,-9.55,-18.85,0.2
+tom,20,-1.2,-11.95,8.35
+tom-playbook,20,2.4,-4.85,10.0

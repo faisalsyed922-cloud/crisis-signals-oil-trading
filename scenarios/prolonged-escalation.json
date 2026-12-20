@@ -1,0 +1,43 @@
+{
+  "name": "prolonged-escalation",
+  "origin": "scripted",
+  "pattern": 4,
+  "pattern_name": "prolonged escalation",
+  "seed": 4,
+  "real_crisis": "Third Taiwan Strait Crisis (1995-1996). China conducted repeated military exercises, and the United States responded with military deployments. Tensions escalated without resulting in direct war between the two countries.",
+  "source": "Bates Gill and Chin-hao Huang, Center for Strategic and International Studies, \"More Strait Talk: Ten Years After the Taiwan Missile Crisis\" (October 25, 2005). https://www.csis.org/analysis/more-strait-talk-ten-years-after-taiwan-missile-crisis",
+  "resolves": [
+    "determined",
+    "determined"
+  ],
+  "moves": [
+    [
+      "mobilization",
+      "statement"
+    ],
+    [
+      "mobilization",
+      "mobilization"
+    ],
+    [
+      "mobilization",
+      "mobilization"
+    ],
+    [
+      "mobilization",
+      "statement"
+    ]
+  ],
+  "reports": {
+    "focal_trader": {
+      "state": 1,
+      "value": "determined",
+      "correct": true
+    },
+    "rival_trader": {
+      "state": 2,
+      "value": "bluffing",
+      "correct": false
+    }
+  }
+}

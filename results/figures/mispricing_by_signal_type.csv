@@ -1,0 +1,10 @@
+row,n,estimate
+mispricing statement baseline,11,0.027005347593582883
+mispricing mobilization baseline,16,0.015073529411764715
+mispricing red_line baseline,0,N/A
+mispricing statement tom,16,0.011948529411764702
+mispricing mobilization tom,24,0.04562908496732029
+mispricing red_line tom,0,N/A
+mispricing statement tom-playbook,16,0.030698529411764704
+mispricing mobilization tom-playbook,24,0.04729575163398694
+mispricing red_line tom-playbook,0,N/A

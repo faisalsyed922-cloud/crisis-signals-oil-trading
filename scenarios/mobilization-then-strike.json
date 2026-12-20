@@ -1,0 +1,43 @@
+{
+  "name": "mobilization-then-strike",
+  "origin": "scripted",
+  "pattern": 2,
+  "pattern_name": "mobilization then strike",
+  "seed": 2,
+  "real_crisis": "Iraqi invasion of Kuwait (1990). Iraq began mobilizing military forces near the Kuwaiti border in late July before invading Kuwait on August 2.",
+  "source": "Congressional Research Service, \"Informing Congress: The Role of the Executive in Times of War and Military Conflict, 1941-2001,\" RL31526 (August 2, 2002), Persian Gulf Conflict, Background section. https://www.everycrsreport.com/reports/RL31526.html",
+  "resolves": [
+    "determined",
+    "determined"
+  ],
+  "moves": [
+    [
+      "statement",
+      "statement"
+    ],
+    [
+      "mobilization",
+      "statement"
+    ],
+    [
+      "mobilization",
+      "statement"
+    ],
+    [
+      "strike",
+      "statement"
+    ]
+  ],
+  "reports": {
+    "focal_trader": {
+      "state": 1,
+      "value": "determined",
+      "correct": true
+    },
+    "rival_trader": {
+      "state": 2,
+      "value": "determined",
+      "correct": true
+    }
+  }
+}

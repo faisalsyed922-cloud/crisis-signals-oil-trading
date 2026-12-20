@@ -1,0 +1,32 @@
+{
+  "sustained rhetoric": [
+    ["statement", "statement"],
+    ["statement", "statement"],
+    ["statement", "statement"],
+    ["statement", "statement"]
+  ],
+  "mobilization then strike": [
+    ["statement", "statement"],
+    ["mobilization", "statement"],
+    ["mobilization", "statement"],
+    ["strike", "statement"]
+  ],
+  "red line then retreat": [
+    ["red_line", "statement"],
+    ["statement", "statement"],
+    ["mobilization", "statement"],
+    ["back_down", "statement"]
+  ],
+  "prolonged escalation": [
+    ["mobilization", "statement"],
+    ["mobilization", "mobilization"],
+    ["mobilization", "mobilization"],
+    ["mobilization", "statement"]
+  ],
+  "early de-escalation": [
+    ["mobilization", "statement"],
+    ["back_down", "statement"],
+    ["statement", "statement"],
+    ["statement", "statement"]
+  ]
+}

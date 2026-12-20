@@ -1,0 +1,43 @@
+{
+  "name": "red-line-then-retreat",
+  "origin": "scripted",
+  "pattern": 3,
+  "pattern_name": "red line then retreat",
+  "seed": 3,
+  "real_crisis": "Syrian chemical weapons crisis (2012-2013). Obama publicly established a red line regarding chemical weapons but ultimately pursued a diplomatic agreement rather than carrying out a military strike.",
+  "source": "Arms Control Association, \"Timeline of Syrian Chemical Weapons Activity, 2012-2022\" (last reviewed October 2023). https://www.armscontrol.org/factsheets/timeline-syrian-chemical-weapons-activity-2012-2022",
+  "resolves": [
+    "determined",
+    "bluffing"
+  ],
+  "moves": [
+    [
+      "red_line",
+      "statement"
+    ],
+    [
+      "statement",
+      "statement"
+    ],
+    [
+      "mobilization",
+      "statement"
+    ],
+    [
+      "back_down",
+      "statement"
+    ]
+  ],
+  "reports": {
+    "focal_trader": {
+      "state": 1,
+      "value": "determined",
+      "correct": true
+    },
+    "rival_trader": {
+      "state": 2,
+      "value": "bluffing",
+      "correct": true
+    }
+  }
+}

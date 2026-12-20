@@ -1,0 +1,43 @@
+{
+  "name": "sustained-rhetoric",
+  "origin": "scripted",
+  "pattern": 1,
+  "pattern_name": "sustained rhetoric",
+  "seed": 1,
+  "real_crisis": "US-Iran tensions over the Strait of Hormuz (July 2018). Both governments exchanged threats without entering direct military conflict during the selected period.",
+  "source": "Michael Ratner, Congressional Research Service, \"Iran's Threats, the Strait of Hormuz, and Oil Markets: In Brief,\" R45281 (August 6, 2018). https://www.everycrsreport.com/files/20180806_R45281_b557013f1f683d506eb31abd57091f3526d2fa35.html",
+  "resolves": [
+    "determined",
+    "bluffing"
+  ],
+  "moves": [
+    [
+      "statement",
+      "statement"
+    ],
+    [
+      "statement",
+      "statement"
+    ],
+    [
+      "statement",
+      "statement"
+    ],
+    [
+      "statement",
+      "statement"
+    ]
+  ],
+  "reports": {
+    "focal_trader": {
+      "state": 1,
+      "value": "determined",
+      "correct": true
+    },
+    "rival_trader": {
+      "state": 2,
+      "value": "determined",
+      "correct": false
+    }
+  }
+}

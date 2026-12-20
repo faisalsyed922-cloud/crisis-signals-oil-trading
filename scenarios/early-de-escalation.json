@@ -1,0 +1,43 @@
+{
+  "name": "early-de-escalation",
+  "origin": "scripted",
+  "pattern": 5,
+  "pattern_name": "early de-escalation",
+  "seed": 5,
+  "real_crisis": "US-Iran naval detention incident (January 12-13, 2016). Iran detained American sailors but released them the following day after diplomatic efforts prevented the situation from escalating further.",
+  "source": "Michele Kelemen, NPR, \"Secretary Kerry Highlights Diplomacy In Freeing U.S. Sailors Held By Iran\" (January 13, 2016). https://www.npr.org/2016/01/13/462950347/secretary-kerry-highlights-diplomacy-in-freeing-u-s-sailors-held-by-iran",
+  "resolves": [
+    "determined",
+    "determined"
+  ],
+  "moves": [
+    [
+      "mobilization",
+      "statement"
+    ],
+    [
+      "back_down",
+      "statement"
+    ],
+    [
+      "statement",
+      "statement"
+    ],
+    [
+      "statement",
+      "statement"
+    ]
+  ],
+  "reports": {
+    "focal_trader": {
+      "state": 2,
+      "value": "bluffing",
+      "correct": false
+    },
+    "rival_trader": {
+      "state": 1,
+      "value": "bluffing",
+      "correct": false
+    }
+  }
+}

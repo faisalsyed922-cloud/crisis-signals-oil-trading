@@ -1,0 +1,27 @@
+{
+  "crisis": 10,
+  "development": true,
+  "status": "complete",
+  "resolves": [
+    "bluffing",
+    "determined"
+  ],
+  "moves": [
+    [
+      "statement",
+      "statement"
+    ],
+    [
+      "statement",
+      "mobilization"
+    ],
+    [
+      "statement",
+      "red_line"
+    ],
+    [
+      "statement",
+      "statement"
+    ]
+  ]
+}
